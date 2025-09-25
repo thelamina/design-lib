@@ -1,0 +1,57 @@
+/* storybook-preview.css */
+
+body {
+	background-color: #020617 !important;
+}
+
+/* DOCS PAGE STYLING */
+body .sbdocs-wrapper {
+	background-color: #020617 !important; /* Dark navy */
+	color: #ffffff !important;
+	padding: 2rem;
+}
+
+/* Headings in Docs */
+body .sbdocs-wrapper h1,
+body .sbdocs-wrapper h2,
+body .sbdocs-wrapper h3,
+body .sbdocs-wrapper h4,
+body .sbdocs-wrapper h5,
+body .sbdocs-wrapper h6 {
+	color: #ffffff !important;
+}
+
+/* Links */
+body .sbdocs-wrapper a {
+	color: #38bdf8 !important; /* Tailwind sky-400 */
+	text-decoration: underline;
+}
+
+/* Code blocks */
+body .sbdocs-wrapper pre,
+body .sbdocs-wrapper code {
+	background-color: #1e293b !important; /* Tailwind slate-800 */
+	color: #e2e8f0 !important; /* Tailwind slate-200 */
+	padding: 0.5rem;
+	border-radius: 4px;
+	font-family: monospace;
+}
+
+/* Tables */
+body .sbdocs-wrapper table {
+	border-collapse: collapse;
+	width: 100%;
+	margin-top: 1rem;
+}
+
+body .sbdocs-wrapper th,
+body .sbdocs-wrapper td {
+	border: 1px solid #334155; /* Tailwind slate-700 */
+	padding: 0.5rem;
+}
+
+/* Adjust spacing */
+body .sbdocs-wrapper p {
+	margin-bottom: 1rem;
+	color: #ffffff !important;
+}
